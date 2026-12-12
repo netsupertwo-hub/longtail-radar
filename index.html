@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Longtail Radar — Solana token risk agent</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="brand">
+    <div class="logo">◎</div>
+    <div>
+      <h1>Longtail Radar</h1>
+      <p>Solana long-tail token risk agent</p>
+    </div>
+  </div>
+  <div class="head-right">
+    <span id="modeBadge" class="badge demo">DEMO SNAPSHOT</span>
+    <button id="connectBtn" class="btn primary">Connect Phantom</button>
+  </div>
+</header>
+
+<section class="stats" id="stats"></section>
+
+<main>
+  <section class="panel table-panel">
+    <div class="panel-head">
+      <h2>Radar — trending &amp; new Solana pools</h2>
+      <div class="filters" id="filters">
+        <button data-f="all" class="on">All</button>
+        <button data-f="fresh">New &lt;48h</button>
+        <button data-f="risky">High risk</button>
+        <button data-f="watch">Watchlist</button>
+      </div>
+    </div>
+    <table>
+      <thead><tr>
+        <th>Token</th><th>Price</th><th>24h</th><th>Liquidity</th><th>Mkt cap</th>
+        <th>Churn</th><th>Age</th><th>Risk</th><th>Opp.</th>
+      </tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+    <p class="attrib">Market data by <a href="https://www.coingecko.com" target="_blank" rel="noreferrer">CoinGecko</a>
+      · Risk scores by Longtail Radar's open model · Not financial advice</p>
+  </section>
+
+  <aside>
+    <nav class="tabs" id="tabs">
+      <button data-tab="detail" class="on">Token detail</button>
+      <button data-tab="brief">Agent brief</button>
+      <button data-tab="wallet">My wallet</button>
+    </nav>
+    <section class="panel tabpage" id="tab-detail"></section>
+    <section class="panel tabpage hidden" id="tab-brief"></section>
+    <section class="panel tabpage hidden" id="tab-wallet"></section>
+  </aside>
+</main>
+
+<footer>Built during the CoinGecko × Superteam “Long Tail” hackathon (Dec 2026) ·
+  Data by CoinGecko · Read-only Solana integration — this app never asks you to sign a transaction.</footer>
+
+<script type="module" src="src/app.js"></script>
+</body>
+</html>
